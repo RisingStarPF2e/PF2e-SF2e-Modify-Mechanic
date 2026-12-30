@@ -3,22 +3,62 @@ Macro/Module for helping with Starfinder 2nd Edition/Pathfinder 2nd Edition w/ S
 
 ## About
 Built for/on Foundry VTT v14.371 and the Starfinder 2e area calculation methods of system version 1.7.2.
-This is a small module that allows a dense Javascript Macro to do the heavy lifting of applying the Mechanic's (Tech Core) over 28 different modify abilities via generated effects applied to targets as the system doesn't support any automation at this time and I'm sick of extemporing everything.
+This is a small module that allows a dense Javascript Macro to do the heavy lifting of applying the Mechanic's (Tech Core) over 28 different modify abilities via generated effects applied to targets as the system doesn't support any automation at this time and I'm sick of extemporing everything. With rules elements and the current setup of SF2e/Foundry you cannot modify the Area radius of something without adjusting the overall range. This module gets around all that too.
+-----
+## Features (top to bottom)
+<img width="1561" height="845" alt="image" src="https://github.com/user-attachments/assets/1180202b-52c6-4d84-b983-b79c94a3cc03" />
+- General, Exocortex, Class Feat provided Modify categories. 
+    - _It recognizes what level you are, feats you have and what feats you don't and recognizes if you have Drone, Turret, Mine Exocortex(s) to be compact._
 
-Of which are **14 different Class Feats** that only appear in the macro if the selected (not targeted) character has the corresponding feats that provide their own modify actions or that modify the values of other modify actions (Big Boom, Boosting the Basics).
+<img width="388" height="264" alt="image" src="https://github.com/user-attachments/assets/78a10978-bca8-4c44-aeb6-3a0679e884c3" />
+- _"Tree's" like Transmutative Casing -> Advanced Transmutative Casing -> Superior Transmutative Casing instead of multiple entries in the macro, it will condense the added features into a unified entry. (If you had Superior, only superior shows up but with all the options/info of earlier feats rather than 3 blocks.)_
 
+- Text reminder of what passive feats you have are doing including all class features from levels 1 - 20.
 - It has a toggle for durations of effects based on what feats you have (Enduring Mods, Extra Enduring Mods, Steady Modifications, etc.) 
-- It also has a friendly tiny-text reminder of what passive feats you have are doing including all class features from levels 1 - 20.
-- Also, if you have some of the feat "tree's" like Transmutative Casing -> Advanced Transmutative Casing, Superior Transmutative Casing instead of multiple entries in the macro, it will condense the added features into an easier to read unified entry. (If you had Superior, only superior shows up but with all the options/info of earlier feats rather than 3 blocks.)
-- A unified solution to Shift Array/Turret users.
+-----
+### [General Modify Actions](https://2e.aonsrd.com/actions/546-modify)
+- Big Boom (Increases radius/cone/lines correctly, is affected by Boosting The Basics correctly without modifying the overall range increment.)
+- Bunker Buster (Note/Reminder is added to damage roll.  Is affected by Boosting The Basics. Note that Razing as of this time is also not automated by the system.)
+- Incapacitant (Fully works, is affected by Boosting The Basics via adding a note to damage rolls with the modded weapon.)
+- Long-range Propulsors (Fully works, is affected by Boosting The Basics correctly.)
+- Magnetic Levitators (Adds 10 fly speed, will add 20 if you have Boosting The Basics.)
+- Troubleshoot (Reduces glitching condition on target by -1, 2 if you have Boosting The Basics. Note that Glitching is not possible on items at this time and it's just a general effect on a creature.)
 
-## Testing/Compatibility
-I've tested this over many hours but only in the SF2e system proper, not in the PF2e system w/ anachronism, but I have enabled it for others to test and applied a patch for detecting the SF2e Anachronism module for Troubleshoot.
+[Level 5 Modify Actions:](https://2e.aonsrd.com/classes/7-mechanic)
+- Energy Versatility (Works correctly.)
+- Physical Versatility (Works correctly.)
 
-## AI Disclosure
-This module was made with 6.3 Astra/6.2 Sol but contains no generative parts except for code. All of the descriptions, condensing and planning was done by a human, and it still sucked to do. I do understand how this functions, but do not claim this work as mine alone or anything and I am not proud letting skynet in my life. But, I hated sitting in the dark for a year with no automation more.
+### [Drone Exo Modify Actions](https://2e.aonsrd.com/classes/7-mechanic/exocortex/1-drone) 
+- Desperate Repair (Auto-calcs, works correctly.)
+- Killbot (Auto-calcs, works correctly.)
 
-## What This Module Does Technically:
+### [Mine Exo Modify Actions](https://2e.aonsrd.com/classes/7-mechanic/exocortex/2-mine)
+- Smart Mine (Reminder only, note that features like Bombard Soldier excluding X ally targets and things like this are not automated by the system at this time.)
+- Targeting Mine (Note reminder on damage roll because we cannot define/don't have a way to differentiate mines from other things.)
+
+### [Turret Exo Modify Actions](https://2e.aonsrd.com/classes/7-mechanic/exocortex/3-turret)
+- Pinpoint Shot (Correctly adds modifiers to damage, effect is infinite and disregards the duration setting.)
+- Shift Array (Correctly creates a weapon entry and will replace any previous array.) [NOTE that there is NO way to remove these weapon entries when made normally, so I have provided a second "Remove Shift Array Weapon" Macro!]
+
+### Class Feat Modify Actions
+- [Explosive Shot](https://2e.aonsrd.com/feats/2804-explosive-shot) (adds correct splash per weapon die.)
+- [Healing Mines](https://2e.aonsrd.com/feats/2812-healing-mines) (Reminder added to damage rolls, cannot automate.)
+- [Energy Neutralizer](https://2e.aonsrd.com/feats/2817-energy-neutralizer) -> Enhanced Energy Neutralizer (Works correctly and respects the tree.)
+- [Transmutative Casing](https://2e.aonsrd.com/feats/2820-transmutative-casing) -> Advanced Transmutative Casing -> Superior Transmutative Casing (Adds precious material flag to weapon, respects the tree.)
+- [Maneuvering Mines](https://2e.aonsrd.com/feats/2824-maneuvering-mines) (Gives both Big Bang and Black Hole the Modify actions, NOT the Solarion Feats... Yes they copy-pasta'd the names!)
+    - Big Bang (Reminder on damage.)
+    - Black Hole (Reminder on damage.)
+- [Debilitating Exocortex](https://2e.aonsrd.com/feats/2822-debilitating-exocortex) -> Improved Debilitating Exocortex -> Double Debilitating Exocortex (Work correctly, condenses as expected.)
+- [Glitch Pulse](https://2e.aonsrd.com/feats/2847-glitch-pulse) (Reminder added to damage rolls.)
+- [Exploitive Assault](https://2e.aonsrd.com/feats/2855-exploitive-assault) (Reminder in damage rolls as you cannot predicate a reduction of resistance like that easily.)
+
+### Passive Automations/Reminders (Middle of Macro)
+- [Boosting The Basics](https://2e.aonsrd.com/feats/2821-boosting-the-basics) (Full Automation/Value Changes if you have it.)
+- [Steady Modifications](https://2e.aonsrd.com/feats/2844-steady-modifications) (Unlocks Steady Modification duration and **makes it the default rather than end of turn.**)
+- [Enduring Mods](https://2e.aonsrd.com/classes/7-mechanic) (Unlocks the 24hr Enduring Mod duration.)
+- [Remote Mods](https://2e.aonsrd.com/classes/7-mechanic), [Extra Enduring Mods](https://2e.aonsrd.com/feats/2861-extra-enduring-mods), [Manifold Mods](https://2e.aonsrd.com/classes/7-mechanic), [Instant Mods](https://2e.aonsrd.com/classes/7-mechanic) (Reminder.)
+-----
+## What This Module Does Technically
 This module is useless without the included SF2e Modify Macro.
 It modifies/patches the synchronous prepareAreaAttack call and it has some criteria to restore it to default immediately upon incompatibility/monkey patched around.
 
@@ -26,3 +66,5 @@ The module runs a "monkey patch" that is client-side (otherwise everybody would 
 
 It changes prepared data on runtime in how Grenades/Automatic/Burst function/are displayed to "trick" Big Boom's modification of Area, Range, ETC to show up for all clients and the correct radius template in cards, etc. Something rules elements alone cannot accomplish.
 
+## AI Disclosure
+This module was made with 6.3 Astra/6.2 Sol but contains no generative parts except for code. All of the descriptions, condensing and planning was done by a human, and it still sucked to do. I do understand how this functions, but do not claim this work as mine alone or anything and I am not proud letting skynet in my life. But, I hated sitting in the dark for a year with no automation more.
