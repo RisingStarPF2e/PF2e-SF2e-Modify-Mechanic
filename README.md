@@ -3,13 +3,14 @@ Macro/Module for helping with Starfinder 2nd Edition/Pathfinder 2nd Edition w/ S
 
 ## About
 
-Built for/on Foundry VTT v14.371 and the Starfinder 2e area calculation methods of system version 1.7.2.
+**Built for/on Foundry VTT v14.371 and the Starfinder 2e area calculation methods of system version 1.7.2.**
 This is a small module that allows a dense Javascript Macro to do the heavy lifting of applying the Mechanic's (Tech Core) over 28 different modify abilities via generated effects applied to targets as the system doesn't support any automation at this time and I'm sick of extemporing everything. With rules elements and the current setup of SF2e/Foundry you cannot modify the Area radius of something without adjusting the overall range. This module gets around all that too.
 
 -----
 
 ## Features (top to bottom)
 <img width="1561" height="845" alt="image" src="https://github.com/user-attachments/assets/1180202b-52c6-4d84-b983-b79c94a3cc03" />
+
 - General, Exocortex, Class Feat provided Modify categories. 
     - _It recognizes what level you are, feats you have and what feats you don't and recognizes if you have Drone, Turret, Mine Exocortex(s) to be compact._
 
