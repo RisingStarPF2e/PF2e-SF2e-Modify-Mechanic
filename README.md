@@ -2,20 +2,27 @@
 Macro/Module for helping with Starfinder 2nd Edition/Pathfinder 2nd Edition w/ SF2e Anachronism's use of the Mechanic Classes Modify Actions!
 
 ## About
+
 Built for/on Foundry VTT v14.371 and the Starfinder 2e area calculation methods of system version 1.7.2.
 This is a small module that allows a dense Javascript Macro to do the heavy lifting of applying the Mechanic's (Tech Core) over 28 different modify abilities via generated effects applied to targets as the system doesn't support any automation at this time and I'm sick of extemporing everything. With rules elements and the current setup of SF2e/Foundry you cannot modify the Area radius of something without adjusting the overall range. This module gets around all that too.
+
 -----
+
 ## Features (top to bottom)
 <img width="1561" height="845" alt="image" src="https://github.com/user-attachments/assets/1180202b-52c6-4d84-b983-b79c94a3cc03" />
 - General, Exocortex, Class Feat provided Modify categories. 
     - _It recognizes what level you are, feats you have and what feats you don't and recognizes if you have Drone, Turret, Mine Exocortex(s) to be compact._
 
 <img width="388" height="264" alt="image" src="https://github.com/user-attachments/assets/78a10978-bca8-4c44-aeb6-3a0679e884c3" />
+
 - _"Tree's" like Transmutative Casing -> Advanced Transmutative Casing -> Superior Transmutative Casing instead of multiple entries in the macro, it will condense the added features into a unified entry. (If you had Superior, only superior shows up but with all the options/info of earlier feats rather than 3 blocks.)_
 
 - Text reminder of what passive feats you have are doing including all class features from levels 1 - 20.
-- It has a toggle for durations of effects based on what feats you have (Enduring Mods, Extra Enduring Mods, Steady Modifications, etc.) 
+- It has a toggle for durations of effects based on what feats you have (Enduring Mods, Extra Enduring Mods, Steady Modifications, etc.)
+
+
 -----
+
 ### [General Modify Actions](https://2e.aonsrd.com/actions/546-modify)
 - Big Boom (Increases radius/cone/lines correctly, is affected by Boosting The Basics correctly without modifying the overall range increment.)
 - Bunker Buster (Note/Reminder is added to damage roll.  Is affected by Boosting The Basics. Note that Razing as of this time is also not automated by the system.)
