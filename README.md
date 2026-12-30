@@ -3,7 +3,6 @@
 <img width="283" height="113" alt="image" src="https://github.com/user-attachments/assets/21fbb716-6d2d-424d-9a72-e6521b6b1fcd" />
 
 **Built for/on Foundry VTT v14.371 and the Starfinder 2e area calculation methods of system version 1.7.2.**
-<img width="303" height="74" alt="image" src="https://github.com/user-attachments/assets/5613a874-beb9-484e-bdf1-ee9efcf3cfd5" />
 <img width="348" height="259" alt="image" src="https://github.com/user-attachments/assets/51e699e9-3733-4e59-bbf7-0b15ec8aca84" />
 
 
