@@ -3,12 +3,13 @@ Macro/Module for helping with Starfinder 2nd Edition/Pathfinder 2nd Edition w/ S
 
 ## About
 Built for/on Foundry VTT v14.371 and the Starfinder 2e area calculation methods of system version 1.7.2.
-This is a small module that allows a dense Javascript Macro to do the heavy lifting of applying the Mechanic's (Tech Core) over 28 different modify abilities via generated effects as the system doesn't support any automation at this time and I'm sick of extemporing everything.
-Of which are 14 different Class Feats that only appear if the targeted character has the corresponding feats that provide their own modify actions or that modify the values of other modify actions (Big Boom, Boosting the Basics).
+This is a small module that allows a dense Javascript Macro to do the heavy lifting of applying the Mechanic's (Tech Core) over 28 different modify abilities via generated effects applied to targets as the system doesn't support any automation at this time and I'm sick of extemporing everything.
 
-- It has a toggle for duration based on what feats you have (Enduring Mods, Extra Enduring Mods, Steady Modifications, etc.) 
-- It also has a friendly tiny-text reminder of what passive feats you have are doing. 
-- Also, if you have some of the feat "tree's" like Transmutative Casing -> Advanced Transmutative Casing, Superior Transmutative Casing instead of multiple entries in the macro, it will condense the added features into an easier to read unified entry. (If you had Superior, only superior shows up but with all the options/info of earlier feats.)
+Of which are **14 different Class Feats** that only appear in the macro if the selected (not targeted) character has the corresponding feats that provide their own modify actions or that modify the values of other modify actions (Big Boom, Boosting the Basics).
+
+- It has a toggle for durations of effects based on what feats you have (Enduring Mods, Extra Enduring Mods, Steady Modifications, etc.) 
+- It also has a friendly tiny-text reminder of what passive feats you have are doing including all class features from levels 1 - 20.
+- Also, if you have some of the feat "tree's" like Transmutative Casing -> Advanced Transmutative Casing, Superior Transmutative Casing instead of multiple entries in the macro, it will condense the added features into an easier to read unified entry. (If you had Superior, only superior shows up but with all the options/info of earlier feats rather than 3 blocks.)
 - A unified solution to Shift Array/Turret users.
 
 ## Testing/Compatibility
