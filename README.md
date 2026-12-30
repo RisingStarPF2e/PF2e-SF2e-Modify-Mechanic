@@ -6,8 +6,6 @@ Macro/Module for helping with Starfinder 2nd Edition/Pathfinder 2nd Edition w/ S
 **Built for/on Foundry VTT v14.371 and the Starfinder 2e area calculation methods of system version 1.7.2.**
 This is a small module that allows a dense Javascript Macro to do the heavy lifting of applying the Mechanic's (Tech Core) over 28 different modify abilities via generated effects applied to targets as the system doesn't support any automation at this time and I'm sick of extemporing everything. With rules elements and the current setup of SF2e/Foundry you cannot modify the Area radius of something without adjusting the overall range. This module gets around all that too.
 
------
-
 ## Features (top to bottom)
 <img width="1561" height="845" alt="image" src="https://github.com/user-attachments/assets/1180202b-52c6-4d84-b983-b79c94a3cc03" />
 
@@ -65,7 +63,7 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 - [Steady Modifications](https://2e.aonsrd.com/feats/2844-steady-modifications) (Unlocks Steady Modification duration and **makes it the default rather than end of turn.**)
 - [Enduring Mods](https://2e.aonsrd.com/classes/7-mechanic) (Unlocks the 24hr Enduring Mod duration.)
 - [Remote Mods](https://2e.aonsrd.com/classes/7-mechanic), [Extra Enduring Mods](https://2e.aonsrd.com/feats/2861-extra-enduring-mods), [Manifold Mods](https://2e.aonsrd.com/classes/7-mechanic), [Instant Mods](https://2e.aonsrd.com/classes/7-mechanic) (Reminder.)
------
+
 ## What This Module Does Technically
 This module is useless without the included SF2e Modify Macro.
 It modifies/patches the synchronous prepareAreaAttack call and it has some criteria to restore it to default immediately upon incompatibility/monkey patched around.
