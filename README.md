@@ -106,6 +106,6 @@ It changes prepared data on runtime how Grenades/Automatic/Burst function/are di
 This module was made with 6.3 Astra/6.2 Sol for 99% of the code. All of the descriptions, condensing and planning was done by a human, and it still sucked to do. I do understand how this functions, but do not claim this work as mine alone or anything and I am not proud letting skynet in my life. But, I hated sitting in the dark for a year with no automation more/the time wasted over modify. F generative art/music/video! F it right into RADIANT FIRE!
 
 ### Made in part by [RisingStarPF2e](https://www.youtube.com/@RisingStarPF2E)
-_aka Rapfinder, Aka "Talks a Lot On Reddit"_
+_aka Rapfinder, aka "Talks a Lot On Reddit" Saying and doing the things that not a lot of people will._
 
 <a href='https://ko-fi.com/U7U3O48R5' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi6.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
