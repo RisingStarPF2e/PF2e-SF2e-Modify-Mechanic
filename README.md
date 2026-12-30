@@ -1,11 +1,11 @@
 # SF2e/PF2e Modify - Mechanic
+<img width="291" height="115" alt="image" src="https://github.com/user-attachments/assets/7e227e1a-4675-486b-8f4e-3900f9560af2" />
+**Built for/on Foundry VTT v14.371 and the Starfinder 2e area calculation methods of system version 1.7.2.**
+
 Macro/Module for helping with Starfinder 2nd Edition/Pathfinder 2nd Edition w/ SF2e Anachronism's use of the Mechanic Class "Modify"!
 
 ## About
-
-**Built for/on Foundry VTT v14.371 and the Starfinder 2e area calculation methods of system version 1.7.2.**
-
-This is a small module that allows a dense Javascript Macro to do the heavy lifting of applying the Mechanic's (Tech Core) over 28 different modify abilities via generated effects applied to targets as the system doesn't support any automation at this time and I'm sick of extemporing everything. With rules elements and the current setup of SF2e/Foundry you cannot modify the Area radius of something without adjusting the overall range. This module gets around all that too.
+This is a small module that allows a dense Javascript Macro to do the heavy lifting of applying the Mechanics (Tech Core) over 28 different modify abilities via generated effects applied to targets as the system doesn't support any automation at this time and I'm sick of extemporing everything. With rules elements and the current setup of SF2e/Foundry you cannot modify the Area radius of something without adjusting the overall range. This module gets around all that too.
 
 ### Videos In Action
 - 📼 [Select a Mechanic, Target, It Creates the Effect as it should!](https://github.com/user-attachments/assets/366d34f3-1a36-46f3-a904-4786162ab3ef)
