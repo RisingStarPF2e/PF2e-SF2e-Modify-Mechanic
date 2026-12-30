@@ -1,0 +1,65 @@
+{
+  "id": "sf2e-modify-mechanic",
+  "title": "SF2e/PF2e Modify - Mechanic",
+  "description": "<p><span style=\"font-size:large\">SF2e + PF2e w/ Anachronism Compatible</span>, <strong>automates/reminds the many considerations of the Modify Action(s) from the Starfinder 2nd Edition Class: Mechanic. </strong>Everything from levels 1 - 20,<strong> </strong>contained within one single Macro!</p><p>Grenades, Auto-Fire, and Area Fire templates/bonuses without permanently modifying weapons via a easy to use macro, reminders and condensing of the vastness of Modify! It modifies/patches the synchronous prepareAreaAttack call to do what Rules Elements alone cannot.</p><p><span style=\"font-size:large\">Please go to the <a href=\"https://github.com/RisingStarPF2e/SF2e-Modify-Mechanic\">Github Page</a> for a detailed breakdown of this module's features! </span></p>",
+  "version": "1.0",
+  "manifest": "https://github.com/RisingStarPF2e/PF2e-SF2e-Modify-Mechanic/releases/latest/download/module.json",
+  "download": "https://github.com/RisingStarPF2e/PF2e-SF2e-Modify-Mechanic/releases/download/1.0/module.zip",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "sf2e",
+        "type": "system",
+        "compatibility": {}
+      },
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/big-boom.mjs"
+  ],
+  "authors": [
+    {
+      "name": "RisingStarPF2e",
+      "discord": "risingstarpf2e",
+      "url": "https://www.youtube.com/@RisingStarPF2E",
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/RisingStarPF2e/SF2e-Modify-Mechanic",
+  "packs": [
+    {
+      "name": "sf2e-modify-mechanic",
+      "label": "SF2e Modify - Mechanic",
+      "path": "packs/sf2e-modify-mechanic",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "sf2e",
+      "flags": {}
+    },
+    {
+      "name": "pf2e-modify-mechanic",
+      "label": "PF2e Modify - Mechanic",
+      "path": "packs/pf2e-modify-mechanic",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    }
+  ],
+  "flags": {}
+}
