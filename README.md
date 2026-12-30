@@ -21,13 +21,20 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 
 - _"Tree's" like Transmutative Casing -> Advanced Transmutative Casing -> Superior Transmutative Casing instead of multiple entries in the macro, it will condense the added features into a unified entry. (If you had Superior, only superior shows up but with all the options/info of earlier feats rather than 3 blocks.)_
 
+<img width="382" height="346" alt="image" src="https://github.com/user-attachments/assets/4280ccd0-13be-43d5-b815-e180c801e8f4" />
+
 - Text reminder of what passive feats you have are doing including all class features from levels 1 - 20.
-- It has a toggle for durations of effects based on what feats you have (Enduring Mods, Extra Enduring Mods, Steady Modifications, etc.)
+
+<img width="338" height="74" alt="image" src="https://github.com/user-attachments/assets/3eeae7ff-a1af-4fe4-8567-3ceacb48dea0" />
+
+- It has a toggle for durations of effects based on what feats you have (Enduring Mods, Extra Enduring Mods, Steady Modifications auto-defaults to 1m, etc.)
 
 
 -----
 
 ### [General Modify Actions](https://2e.aonsrd.com/actions/546-modify)
+<img width="385" height="469" alt="image" src="https://github.com/user-attachments/assets/660a224e-970e-48d9-8f7a-cbfaf37af27f" />
+
 - Big Boom (Increases radius/cone/lines correctly, is affected by Boosting The Basics correctly without modifying the overall range increment.)
 - Bunker Buster (Note/Reminder is added to damage roll.  Is affected by Boosting The Basics. Note that Razing as of this time is also not automated by the system.)
 - Incapacitant (Fully works, is affected by Boosting The Basics via adding a note to damage rolls with the modded weapon.)
@@ -40,16 +47,28 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 - Physical Versatility (Works correctly.)
 
 ### [Drone Exo Modify Actions](https://2e.aonsrd.com/classes/7-mechanic/exocortex/1-drone) 
+<img width="393" height="129" alt="image" src="https://github.com/user-attachments/assets/c243225b-49af-4269-9be1-0d5296cc31a5" />
+
 - Desperate Repair (Auto-calcs, works correctly.)
 - Killbot (Auto-calcs, works correctly.)
 
 ### [Mine Exo Modify Actions](https://2e.aonsrd.com/classes/7-mechanic/exocortex/2-mine)
+<img width="368" height="136" alt="image" src="https://github.com/user-attachments/assets/78e50022-7310-441c-b8fd-3e875cbb8320" />
+
 - Smart Mine (Reminder only, note that features like Bombard Soldier excluding X ally targets and things like this are not automated by the system at this time.)
 - Targeting Mine (Note reminder on damage roll because we cannot define/don't have a way to differentiate mines from other things.)
 
 ### [Turret Exo Modify Actions](https://2e.aonsrd.com/classes/7-mechanic/exocortex/3-turret)
+<img width="372" height="128" alt="image" src="https://github.com/user-attachments/assets/c8f866e0-d65a-4e46-bbce-df4ee9c09339" />
+
 - Pinpoint Shot (Correctly adds modifiers to damage, effect is infinite and disregards the duration setting.)
-- Shift Array (Correctly creates a weapon entry and will replace any previous array.) [NOTE that there is NO way to remove these weapon entries when made normally, so I have provided a second "Remove Shift Array Weapon" Macro!]
+
+<img width="394" height="490" alt="image" src="https://github.com/user-attachments/assets/6c2a2316-a58d-4037-a495-6258fd79167a" />
+<img width="397" height="498" alt="image" src="https://github.com/user-attachments/assets/93edac03-6ce4-4b5e-86ae-dc281c769747" />
+<img width="414" height="72" alt="image" src="https://github.com/user-attachments/assets/001ba301-45f1-4b37-92af-c2cf5cc960ce" />
+
+
+- Shift Array (Correctly creates a weapon entry and will replace any previous array, asks what grade it is, inherits mechanic's attack modifiers.) [NOTE that there is NO way to remove these weapon entries when made normally, so I have provided a second "Remove Shift Array Weapon" Macro!]
 
 ### Class Feat Modify Actions
 - [Explosive Shot](https://2e.aonsrd.com/feats/2804-explosive-shot) (adds correct splash per weapon die.)
