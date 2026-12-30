@@ -108,4 +108,4 @@ This module was made with 6.3 Astra/6.2 Sol for 99% of the code. All of the desc
 ### Made in part by [RisingStarPF2e](https://www.youtube.com/@RisingStarPF2E)
 _aka Rapfinder, Aka "Talks a Lot On Reddit"_
 
-<script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'U7U3O48R5');kofiwidget2.draw();</script> 
+<a href='https://ko-fi.com/U7U3O48R5' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi6.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
