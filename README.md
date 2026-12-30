@@ -66,6 +66,7 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 <img width="394" height="490" alt="image" src="https://github.com/user-attachments/assets/6c2a2316-a58d-4037-a495-6258fd79167a" />
 <img width="397" height="498" alt="image" src="https://github.com/user-attachments/assets/93edac03-6ce4-4b5e-86ae-dc281c769747" />
 <img width="414" height="72" alt="image" src="https://github.com/user-attachments/assets/001ba301-45f1-4b37-92af-c2cf5cc960ce" />
+<img width="349" height="58" alt="image" src="https://github.com/user-attachments/assets/ec1ed617-c87c-4f56-ab70-ce681ff2572b" />
 
 
 - Shift Array (Correctly creates a weapon entry and will replace any previous array, asks what grade it is, inherits mechanic's attack modifiers.) [NOTE that there is NO way to remove these weapon entries when made normally, so I have provided a second "Remove Shift Array Weapon" Macro!]
