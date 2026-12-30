@@ -103,7 +103,7 @@ The module runs a "monkey patch" that is client-side (otherwise everybody would 
 It changes prepared data on runtime how Grenades/Automatic/Burst function/are displayed to "trick" Big Boom's modification of Area, Range, ETC to show up for all clients and the correct radius template in cards, etc. Something rules elements alone cannot accomplish at this time.
 
 ## AI Disclosure
-This module was made with some AI tools Specifically re-integrating and re-factoring sections of the Javascript macro that I would cut in/out in debugging. All of the descriptions, condensing and planning was done by a human, and it still sucked to do/took a lot of time. I do understand how this functions, but do not claim this work as mine alone or anything and I am not proud letting skynet in my life. But, I hated sitting in the dark for a year with no automation more/the time wasted over modify. F generative art/music/video! F it right into RADIANT FIRE!
+This module was made with some AI tools Specifically re-integrating and re-factoring sections of the Javascript macro that I would cut in/out in debugging. All of the descriptions, condensing and planning was done by a human and has been tested to the best of my abilities. It still sucked to do/took a lot of time. I do understand how this functions, but, I am not proud letting skynet in my life. But, I hated sitting in the dark for a year with no automation more/the time wasted over modify. **F generative art/music/video! F it right into RADIANT FIRE!**
 
 ### Made in part by [RisingStarPF2e](https://www.youtube.com/@RisingStarPF2E)
 _aka Rapfinder, aka "Talks a Lot On Reddit" Saying and doing the things that not a lot of people will._
