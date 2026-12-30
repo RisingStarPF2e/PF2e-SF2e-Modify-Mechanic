@@ -95,7 +95,7 @@ It modifies/patches the synchronous prepareAreaAttack call and it has some crite
 
 The module runs a "monkey patch" that is client-side (otherwise everybody would have to run a f12 command on join/every refresh) that is stored only in local memory. This part I could of done without a Module, but it would require changing flags in PHP so a Module was easier.
 
-It changes prepared data on runtime in how Grenades/Automatic/Burst function/are displayed to "trick" Big Boom's modification of Area, Range, ETC to show up for all clients and the correct radius template in cards, etc. Something rules elements alone cannot accomplish.
+It changes prepared data on runtime how Grenades/Automatic/Burst function/are displayed to "trick" Big Boom's modification of Area, Range, ETC to show up for all clients and the correct radius template in cards, etc. Something rules elements alone cannot accomplish at this time.
 
 ## AI Disclosure
-This module was made with 6.3 Astra/6.2 Sol but contains no generative parts except for code. All of the descriptions, condensing and planning was done by a human, and it still sucked to do. I do understand how this functions, but do not claim this work as mine alone or anything and I am not proud letting skynet in my life. But, I hated sitting in the dark for a year with no automation more.
+This module was made with 6.3 Astra/6.2 Sol for 99% of the code. All of the descriptions, condensing and planning was done by a human, and it still sucked to do. I do understand how this functions, but do not claim this work as mine alone or anything and I am not proud letting skynet in my life. But, I hated sitting in the dark for a year with no automation more/the time wasted over modify. F generative art/music/video! F it right into RADIANT FIRE!
