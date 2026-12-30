@@ -83,6 +83,8 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 - [Glitch Pulse](https://2e.aonsrd.com/feats/2847-glitch-pulse) (Reminder added to damage rolls.)
 - [Exploitive Assault](https://2e.aonsrd.com/feats/2855-exploitive-assault) (Reminder in damage rolls as you cannot predicate a reduction of resistance like that easily.)
 
+**The One feat NOT handled at all by this module: [Foolproof Debilitations](https://2e.aonsrd.com/feats/2856-foolproof-debilitations)** (Can't differentiate like this I don't think.)
+
 ### Passive Automations/Reminders (Middle of Macro)
 - [Boosting The Basics](https://2e.aonsrd.com/feats/2821-boosting-the-basics) (Full Automation/Value Changes if you have it.)
 - [Steady Modifications](https://2e.aonsrd.com/feats/2844-steady-modifications) (Unlocks Steady Modification duration and **makes it the default rather than end of turn.**)
