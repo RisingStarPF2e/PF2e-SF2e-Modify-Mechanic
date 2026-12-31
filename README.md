@@ -98,11 +98,11 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 
 ## What This Module Does Technically
 This module is useless without the included SF2e Modify Macro.
-It modifies/patches the synchronous prepareAreaAttack call and it has some criteria to restore it to default immediately upon incompatibility/monkey patched around.
+It modifies/patches the **prepareAreaAttack call** which is in tandem with prepareAttacks(). As of writing/making this you cannot edit  and it has some criteria to restore it to default for safety. I have tested it in heavy module environments and see no compatibility issues or possibilities at this time.
 
-The module runs a "monkey patch" that is client-side (otherwise everybody would have to run a f12 command on join/every refresh) that is stored only in local memory. This part I could of done without a Module, but it would require changing flags in PHP so a Module was easier.
+The module runs a "monkey patch" on runtime (opening foundry) and it dynamically changes values in the macro. Otherwise, if this was just a macro it would function but every user would need to do a f12 command on every load to apply the patch and things like Big Boom / Boosting The Basics could not modify the actual Area Fire entry or dynamically change values.
 
-It changes prepared data on runtime how Grenades/Automatic/Burst function/are displayed to "trick" Big Boom's modification of Area, Range, ETC to show up for all clients and the correct radius template in cards, etc. Something rules elements alone cannot accomplish at this time.
+It works around how Grenades/Automatic/Burst function currently/are displayed to "trick"modification of Area, Range, ETC without needing to increase an item's overall range increment. To show up for all clients the correct modified radius template in cards, etc. Something rules elements alone cannot accomplish at this time.
 
 ## AI Disclosure
 This module was made with some AI tools Specifically re-integrating and re-factoring sections of the Javascript macro that I would cut in/out in debugging. All of the descriptions, condensing and planning was done by a human and has been tested to the best of my abilities. It still sucked to do/took a lot of time. I do understand how this functions, but, I am not proud letting skynet in my life. But, I hated sitting in the dark since October when it released with no automation. **F generative art/music/video! F it right into RADIANT FIRE!**
