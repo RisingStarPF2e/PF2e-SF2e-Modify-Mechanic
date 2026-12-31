@@ -105,10 +105,16 @@ The module runs a "monkey patch" on runtime (opening foundry) and it dynamically
 It works around how Grenades/Automatic/Burst function currently/are displayed to "trick" modification of Area, Range, ETC without needing to increase an item's overall range increment. To show up for all clients the correct modified radius template in cards, etc. Something rules elements alone cannot accomplish at this time.
 
 
-## AI Disclosure
-This module was made with some AI tools (torch and pitchfork) specifically re-integrating and re-factoring sections of the Javascript macro that I would cut in/out in debugging. All of the descriptions, condensing and planning was done by a human and has been tested to the best of my ability. It still sucked to do/took a lot of time. I do understand how this functions, but, I am not proud letting skynet in my life I am not an AI-Bro or a crazy ideological supporter of anything. But, I hated sitting in the dark since October when Tech Core released with no automation. **F generative art/music/video! F it right into RADIANT FIRE!**
+## AI Disclosure (I believe in Disclosure:)
+This module's code was made with the assistance of AI Tools. Specifically for code development, splicing parts of the long .js in and out during debugging and refactoring parts of it. I used to be a junior web dev when I was younger and do understand it/can maintain and edit it myself.
+-
+All other elements are all 100% made by yours truly, a 32 year old nerd named Ray. Ideally, I would prefer the sf2e/pf2e system included functionality for the modify action + area fire call changes as at this time manually doing it all sucks.
+-
+I hate AI too, it's like what the Digital Audio Workstation did to music but affecting so many more industries. Modern recording production techniques [track to midi, regrid align, resamples, reamps, pitch correction] became ubiquitous/expected after the accessibility and cheapening of recording over-time, further commodifying the music industry and the perception of live performance/accidentals.
+-
+You don't get to make something without some kind of something because it's "practical." Most of the time now and most consumers expect it. Maybe that's irrelevant. Maybe it's not. Also haven't really done a lot of music in a long time either as AI comes for that too. At least the DAW needs a human touch/engineer! People still made careers. AI must stay out of art, communication is my opinion. The modify action needs support is also my opinion.
 
-### Made in part by [RisingStarPF2e](https://www.youtube.com/@RisingStarPF2E)
+### Authored by [RisingStarPF2e](https://www.youtube.com/@RisingStarPF2E)
 _aka Rapfinder, aka "Talks a Lot On Reddit" Saying and doing the things that not a lot of people will._
 
 <a href='https://ko-fi.com/U7U3O48R5' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi6.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
