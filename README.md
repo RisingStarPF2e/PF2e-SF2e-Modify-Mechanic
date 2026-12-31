@@ -80,7 +80,7 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 - [Explosive Shot](https://2e.aonsrd.com/feats/2804-explosive-shot) (adds correct splash per weapon die.)
 - [Healing Mines](https://2e.aonsrd.com/feats/2812-healing-mines) (Reminder added to damage rolls, cannot automate.)
 - [Energy Neutralizer](https://2e.aonsrd.com/feats/2817-energy-neutralizer) -> Enhanced Energy Neutralizer (Works correctly and respects the tree.)
-- [Transmutative Casing](https://2e.aonsrd.com/feats/2820-transmutative-casing) -> Advanced Transmutative Casing -> Superior Transmutative Casing (Adds precious material flag to weapon, respects the tree.)
+- [Transmutative Casing](https://2e.aonsrd.com/feats/2820-transmutative-casing) -> Advanced Transmutative Casing -> Superior Transmutative Casing (Adds precious material flag to weapon, respects the tree.) [NOTE that Rules-wise Transmuative Coating only allows ONE material, just like RAW you can only craft an item out of one precious material.]
 - [Maneuvering Mines](https://2e.aonsrd.com/feats/2824-maneuvering-mines) (Gives both Big Bang and Black Hole the Modify actions, NOT the Solarion Feats... Yes they copy-pasta'd the names!)
     - Big Bang (Reminder on damage.)
     - Black Hole (Reminder on damage.)
