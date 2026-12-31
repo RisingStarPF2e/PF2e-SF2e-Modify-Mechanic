@@ -6,10 +6,10 @@
 <img width="348" height="259" alt="image" src="https://github.com/user-attachments/assets/51e699e9-3733-4e59-bbf7-0b15ec8aca84" />
 
 
-Macro/Module for helping with Starfinder 2nd Edition/Pathfinder 2nd Edition w/ SF2e Anachronism's use of the Mechanic Class "Modify"!
+Macro/Module for helping with Starfinder 2nd Edition/Pathfinder 2nd Edition w/ SF2e Anachronism's use of the [Mechanic Class](https://2e.aonsrd.com/classes/7-mechanic) "Modify"!
 
 ## About
-This is a small module that allows a dense Javascript Macro to do the heavy lifting of applying the Mechanics (Tech Core) over 28 different modify abilities via generated effects applied to targets as the system doesn't support any automation at this time and I'm sick of extemporing everything. With rules elements and the current setup of SF2e/Foundry you cannot modify the Area radius of something without adjusting the overall range. This module gets around all that too.
+This is a small module that allows a dense Javascript Macro to do the heavy lifting of applying the [Mechanic](https://2e.aonsrd.com/classes/7-mechanic)s (Tech Core) over 28 different modify abilities via generated effects applied to targets as the system doesn't support any automation at this time and I'm sick of extemporing everything. With rules elements and the current setup of SF2e/Foundry you cannot modify the Area radius of something without adjusting the overall range. This module gets around all that too.
 
 ### Videos In Action
 - 📼 [Select a Mechanic, Target, It Creates the Effect as it should!](https://github.com/user-attachments/assets/366d34f3-1a36-46f3-a904-4786162ab3ef)
