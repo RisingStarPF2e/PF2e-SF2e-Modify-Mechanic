@@ -112,7 +112,7 @@ All other elements are all 100% made by yours truly, a 32 year old nerd named Ra
 -
 I hate AI too, it's like what the Digital Audio Workstation did to music but affecting so many more industries. Modern recording production techniques [track to midi, regrid align, resamples, reamps, pitch correction] became ubiquitous/expected after the accessibility and cheapening of recording over-time, further commodifying the music industry and the perception of live performance/accidentals.
 -
-You don't get to make something without some kind of something because it's "practical." Most of the time now and most consumers expect it. Maybe that's irrelevant. Maybe it's not. Also haven't really done a lot of music in a long time either as AI comes for that too. At least the DAW needs a human touch/engineer! People still made careers. AI must stay out of art, communication is my opinion. The modify action needs support is also my opinion.
+You don't get to make something without some kind of something because it's "practical." Most of the time now (don't get me wrong, live music will always exist.) But, most consumers expect it. Maybe that's irrelevant. Maybe it's not. Also haven't really done a lot of music in a long time either as AI comes for that too. At least the DAW needs a human touch/engineer! People still made careers. AI must stay out of art, communication is my opinion. The modify action needs support is also my opinion.
 
 ### Authored by [RisingStarPF2e](https://www.youtube.com/@RisingStarPF2E)
 _aka Rapfinder, aka "Talks a Lot On Reddit" Saying and doing the things that not a lot of people will._
