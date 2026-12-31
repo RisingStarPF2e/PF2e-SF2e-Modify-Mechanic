@@ -94,7 +94,7 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 - [Boosting The Basics](https://2e.aonsrd.com/feats/2821-boosting-the-basics) (Full Automation/Value Changes if you have it.)
 - [Steady Modifications](https://2e.aonsrd.com/feats/2844-steady-modifications) (Unlocks Steady Modification duration and **makes it the default rather than end of turn.**)
 - [Enduring Mods](https://2e.aonsrd.com/classes/7-mechanic) (Unlocks the 24hr Enduring Mod duration.)
-- [Remote Mods](https://2e.aonsrd.com/classes/7-mechanic), [Extra Enduring Mods](https://2e.aonsrd.com/feats/2861-extra-enduring-mods), [Manifold Mods](https://2e.aonsrd.com/classes/7-mechanic), [Instant Mods](https://2e.aonsrd.com/classes/7-mechanic) (Reminder.)
+- [Remote Mods](https://2e.aonsrd.com/classes/7-mechanic), [Extra Enduring Mods CLASS FEAT](https://2e.aonsrd.com/feats/2861-extra-enduring-mods), [Manifold Mods](https://2e.aonsrd.com/classes/7-mechanic), [Instant Mods](https://2e.aonsrd.com/classes/7-mechanic) (Reminder.)
 
 ## What This Module Does Technically
 This module is useless without the included SF2e Modify Macro.
