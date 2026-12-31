@@ -1,4 +1,4 @@
-# SF2e/PF2e Modify - Mechanic
+# SF2e/PF2e Modify - Mechanic V1.1
 <img width="291" height="115" alt="image" src="https://github.com/user-attachments/assets/7e227e1a-4675-486b-8f4e-3900f9560af2" />
 <img width="283" height="113" alt="image" src="https://github.com/user-attachments/assets/21fbb716-6d2d-424d-9a72-e6521b6b1fcd" />
 
@@ -60,8 +60,11 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 ### [Mine Exo Modify Actions](https://2e.aonsrd.com/classes/7-mechanic/exocortex/2-mine)
 <img width="368" height="136" alt="image" src="https://github.com/user-attachments/assets/78e50022-7310-441c-b8fd-3e875cbb8320" />
 
-- Smart Mine (Reminder only, note that features like Bombard Soldier excluding X ally targets and things like this are not automated by the system at this time.)
-- Targeting Mine (Note reminder on damage roll because we cannot define/don't have a way to differentiate mines from other things.)
+- Smart Mine (Reminder only on the Detonate Mine action, note that features like Bombard Soldier excluding X ally targets and things like this are not automated by the system at this time.)
+- Targeting Mine (Note reminder on the Detonate Mine action because we cannot define.)
+- [Maneuvering Mines](https://2e.aonsrd.com/feats/2824-maneuvering-mines) (Gives both Big Bang and Black Hole Modify actions, _NOT the Solarion Feats... Yes they copy-pasta'd the names!_)
+    - Big Bang (Reminder on the Detonate Mine action)
+    - Black Hole (Reminder on the Detonate Mine action
 
 ### [Turret Exo Modify Actions](https://2e.aonsrd.com/classes/7-mechanic/exocortex/3-turret)
 <img width="372" height="128" alt="image" src="https://github.com/user-attachments/assets/c8f866e0-d65a-4e46-bbce-df4ee9c09339" />
@@ -74,16 +77,13 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 <img width="349" height="58" alt="image" src="https://github.com/user-attachments/assets/ec1ed617-c87c-4f56-ab70-ce681ff2572b" />
 
 
-- Shift Array (Correctly creates a weapon entry and will replace any previous array, asks what grade it is, inherits mechanic's attack modifiers.) [NOTE that there is NO way to remove these weapon entries when made normally, so I have provided a second "Remove Shift Array Weapon" Macro!]
+- Shift Array (Correctly creates a weapon entry and will replace any previous array, asks what grade it is, inherits mechanic's attack modifiers based on a Martial Weapon they have in-hand.) [NOTE that there is NO way to remove these weapon entries when made normally, so I have provided a second "Remove Shift Array Weapon" Macro!]
 
 ### Class Feat Modify Actions
 - [Explosive Shot](https://2e.aonsrd.com/feats/2804-explosive-shot) (adds correct splash per weapon die.)
-- [Healing Mines](https://2e.aonsrd.com/feats/2812-healing-mines) (Reminder added to damage rolls, cannot automate.)
+- [Healing Mines](https://2e.aonsrd.com/feats/2812-healing-mines) (Rolloption that overrides the Detonate Mine action description w/ it's own healing button/calculation, cannot automate otherwise/change damage type to healing.) [Also supports Impressive Healing Mines, again, overriding the overide.)
 - [Energy Neutralizer](https://2e.aonsrd.com/feats/2817-energy-neutralizer) -> Enhanced Energy Neutralizer (Works correctly and respects the tree.)
 - [Transmutative Casing](https://2e.aonsrd.com/feats/2820-transmutative-casing) -> Advanced Transmutative Casing -> Superior Transmutative Casing (Adds precious material flag to weapon, respects the tree.) [NOTE that Rules-wise Transmuative Coating only allows ONE material, just like RAW you can only craft an item out of one precious material.]
-- [Maneuvering Mines](https://2e.aonsrd.com/feats/2824-maneuvering-mines) (Gives both Big Bang and Black Hole the Modify actions, NOT the Solarion Feats... Yes they copy-pasta'd the names!)
-    - Big Bang (Reminder on damage.)
-    - Black Hole (Reminder on damage.)
 - [Debilitating Exocortex](https://2e.aonsrd.com/feats/2822-debilitating-exocortex) -> Improved Debilitating Exocortex -> Double Debilitating Exocortex (Work correctly, condenses as expected.)
 - [Glitch Pulse](https://2e.aonsrd.com/feats/2847-glitch-pulse) (Reminder added to damage rolls.)
 - [Exploitive Assault](https://2e.aonsrd.com/feats/2855-exploitive-assault) (Reminder in damage rolls as you cannot predicate a reduction of resistance like that easily.)
@@ -94,6 +94,7 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 - [Boosting The Basics](https://2e.aonsrd.com/feats/2821-boosting-the-basics) (Full Automation/Value Changes if you have it.)
 - [Steady Modifications](https://2e.aonsrd.com/feats/2844-steady-modifications) (Unlocks Steady Modification duration and **makes it the default rather than end of turn.**)
 - [Enduring Mods](https://2e.aonsrd.com/classes/7-mechanic) (Unlocks the 24hr Enduring Mod duration.)
+    - _**Note that many GM's homebrew/view these as 'At Daily Prep" rather than the official printed 24hrs**. SF2e is the cousin system that hasn't been edited or errata'd as extensively. [In PF2e's history they did the Core Rulebook 3rd Printing Errata](https://paizo.com/pathfinder/faq) that changed many such abilities/spells from 24hrs printed to "at daily prep." for instance to stop 😠 grognard style cheese 🧀. The macro just sets duration 24hrs however w/ the option enabled._
 - [Remote Mods](https://2e.aonsrd.com/classes/7-mechanic), [Extra Enduring Mods CLASS FEAT](https://2e.aonsrd.com/feats/2861-extra-enduring-mods), [Manifold Mods](https://2e.aonsrd.com/classes/7-mechanic), [Instant Mods](https://2e.aonsrd.com/classes/7-mechanic) (Reminder.)
 
 ## What This Module Does Technically
@@ -104,8 +105,13 @@ The module runs a "monkey patch" on runtime (opening foundry) and it dynamically
 
 It works around how Grenades/Automatic/Burst function currently/are displayed to "trick" modification of Area, Range, ETC without needing to increase an item's overall range increment. To show up for all clients the correct modified radius template in cards, etc. Something rules elements alone cannot accomplish at this time.
 
+## Why Didn't You Do More Of This Via Module Rather Than Macro?
+- **Transparency:** I think lots of module creators hide their work/how it works semi-intentionally disguised sometimes as convenience/superiority.
+- **Speed/Performance:** Javascript running seems faster than using hooks/defining lots of custom hooks and makes it more compatible with how some advanced modules currently in the PF2e/SF2e ecosystem function themselves.
+- **Scope:** If it doesn't need to be a module, I don't see why I should do it that way. I view modules as the last-resort like for the needed monkey patching to create function. There's lots of Warp Trolls, even prominent members of the community have heavy opinions.
+
 ## AI Disclosure
-This module was made with some AI tools (torch and pitchfork) specifically re-integrating and re-factoring sections of the Javascript macro that I would cut in/out in debugging. All of the descriptions, condensing and planning was done by a human and has been tested to the best of my abilities. It still sucked to do/took a lot of time. I do understand how this functions, but, I am not proud letting skynet in my life. But, I hated sitting in the dark since October when it released with no automation. **F generative art/music/video! F it right into RADIANT FIRE!**
+This module was made with some AI tools (torch and pitchfork) specifically re-integrating and re-factoring sections of the Javascript macro that I would cut in/out in debugging. All of the descriptions, condensing and planning was done by a human and has been tested to the best of my ability. It still sucked to do/took a lot of time. I do understand how this functions, but, I am not proud letting skynet in my life I am not an AI-Bro or a crazy ideological supporter of anything. But, I hated sitting in the dark since October when Tech Core released with no automation. **F generative art/music/video! F it right into RADIANT FIRE!**
 
 ### Made in part by [RisingStarPF2e](https://www.youtube.com/@RisingStarPF2E)
 _aka Rapfinder, aka "Talks a Lot On Reddit" Saying and doing the things that not a lot of people will._
