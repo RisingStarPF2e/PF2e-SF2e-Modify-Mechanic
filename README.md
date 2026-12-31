@@ -106,7 +106,7 @@ The module runs a "monkey patch" on runtime (opening foundry) and it dynamically
 It works around how Grenades/Automatic/Burst function currently/are displayed to "trick" modification of Area, Range, ETC without needing to increase an item's overall range increment. To show up for all clients the correct modified radius template in cards, etc. Something rules elements alone cannot accomplish at this time.
 
 ## Why Didn't You Do More Of This Via Module Rather Than Macro?
-- **Transparency:** I think lots of module creators hide their work/how it works semi-intentionally disguised sometimes as convenience/superiority.
+- **Transparency:** I think lots of module creators hide their work/how it works semi-intentionally disguised sometimes as convenience/practicality/best practice.
 - **Speed/Performance:** Javascript running seems faster than using hooks/defining lots of custom hooks and makes it more compatible with how some advanced modules currently in the PF2e/SF2e ecosystem function themselves.
 - **Scope:** If it doesn't need to be a module, I don't see why I should do it that way. I view modules as the last-resort like for the needed monkey patching to create function. There's lots of Warp Trolls, even prominent members of the community have heavy opinions.
 
