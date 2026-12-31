@@ -1,5 +1,6 @@
 # SF2e/PF2e Modify - Mechanic V1.1
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Vex4OvWjsB8?si=4Jw0HCyk0qyyjzan" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+### Module Video (Youtube):
+[![Module Video! (1.1)](https://img.youtube.com/vi/Vex4OvWjsB8/0.jpg)](https://www.youtube.com/watch?v=Vex4OvWjsB8E)
 
 <img width="291" height="115" alt="image" src="https://github.com/user-attachments/assets/7e227e1a-4675-486b-8f4e-3900f9560af2" />
 <img width="283" height="113" alt="image" src="https://github.com/user-attachments/assets/21fbb716-6d2d-424d-9a72-e6521b6b1fcd" />
