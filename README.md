@@ -98,14 +98,14 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 
 ## What This Module Does Technically
 This module is useless without the included SF2e Modify Macro.
-It modifies/patches the **prepareAreaAttack call** which is in tandem with prepareAttacks(). As of writing/making this you cannot edit  and it has some criteria to restore it to default for safety. I have tested it in heavy module environments and see no compatibility issues or possibilities at this time.
+It modifies/patches the **prepareAreaAttack call** which is in tandem with prepareAttacks(). I have tested it in heavy module environments and see no compatibility issues or possibilities at this time.
 
 The module runs a "monkey patch" on runtime (opening foundry) and it dynamically changes values in the macro. Otherwise, if this was just a macro it would function but every user would need to do a f12 command on every load to apply the patch and things like Big Boom / Boosting The Basics could not modify the actual Area Fire entry or dynamically change values.
 
-It works around how Grenades/Automatic/Burst function currently/are displayed to "trick"modification of Area, Range, ETC without needing to increase an item's overall range increment. To show up for all clients the correct modified radius template in cards, etc. Something rules elements alone cannot accomplish at this time.
+It works around how Grenades/Automatic/Burst function currently/are displayed to "trick" modification of Area, Range, ETC without needing to increase an item's overall range increment. To show up for all clients the correct modified radius template in cards, etc. Something rules elements alone cannot accomplish at this time.
 
 ## AI Disclosure
-This module was made with some AI tools Specifically re-integrating and re-factoring sections of the Javascript macro that I would cut in/out in debugging. All of the descriptions, condensing and planning was done by a human and has been tested to the best of my abilities. It still sucked to do/took a lot of time. I do understand how this functions, but, I am not proud letting skynet in my life. But, I hated sitting in the dark since October when it released with no automation. **F generative art/music/video! F it right into RADIANT FIRE!**
+This module was made with some AI tools (torch and pitchfork) specifically re-integrating and re-factoring sections of the Javascript macro that I would cut in/out in debugging. All of the descriptions, condensing and planning was done by a human and has been tested to the best of my abilities. It still sucked to do/took a lot of time. I do understand how this functions, but, I am not proud letting skynet in my life. But, I hated sitting in the dark since October when it released with no automation. **F generative art/music/video! F it right into RADIANT FIRE!**
 
 ### Made in part by [RisingStarPF2e](https://www.youtube.com/@RisingStarPF2E)
 _aka Rapfinder, aka "Talks a Lot On Reddit" Saying and doing the things that not a lot of people will._
