@@ -1,4 +1,4 @@
-# SF2e/PF2e Modify - Mechanic V1.1
+# SF2e/PF2e Modify - Mechanic V1.2
 ### Module Video (Youtube):
 [![Module Video! (1.1)](https://img.youtube.com/vi/Vex4OvWjsB8/0.jpg)](https://www.youtube.com/watch?v=Vex4OvWjsB8E)
 
