@@ -25,7 +25,7 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 
 - _"Tree's" like Transmutative Casing -> Advanced Transmutative Casing -> Superior Transmutative Casing instead of multiple entries in the macro, it will condense the added features into a unified entry. (If you had Superior, only superior shows up but with all the options/info of earlier feats rather than 3 blocks.)_
 
-<img width="382" height="346" alt="image" src="https://github.com/user-attachments/assets/4280ccd0-13be-43d5-b815-e180c801e8f4" />
+<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/84b6d67a-316c-425a-9a0e-ef2192890ca4" />
 
 - Text reminder of what passive feats you have are doing including all class features from levels 1 - 20.
 
