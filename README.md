@@ -60,7 +60,7 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 <img width="368" height="136" alt="image" src="https://github.com/user-attachments/assets/78e50022-7310-441c-b8fd-3e875cbb8320" />
 
 - Smart Mine (Reminder only on the Detonate Mine action, note that features like Bombard Soldier excluding X ally targets and things like this are not automated by the system at this time.)
-- Targeting Mine (Note reminder on the Detonate Mine action because we cannot define.)
+- Targeting Mine (Automated and works w/ healing mines, impressive healing mines.)
 - [Maneuvering Mines](https://2e.aonsrd.com/feats/2824-maneuvering-mines) (Gives both Big Bang and Black Hole Modify actions, _NOT the Solarion Feats... Yes they copy-pasta'd the names!_)
     - Big Bang (Reminder on the Detonate Mine action)
     - Black Hole (Reminder on the Detonate Mine action
@@ -102,7 +102,7 @@ With the big-boom.mjs in the Module, it checks the system, it makes modification
 
 It also looks for a legacy/different ID for debugging purposes to warn me when building/testing it via a debug version of the module/macro. Big Boom was the original sole intent of the module before I expanded the macro to do all the other calculations/detections of feats, etc. I have tested it in heavy module environments and see no compatibility issues or possibilities of such at this time as no other module does this kind of thing and I've included a fallback/failsafe. I have tried to include as many notes in the macro and module as possible to explain what/how it's doing things.
 
-## AI Disclosure
+## AI Disclosure / Declaration
 This module's code was made with the assistance of AI Tools. Specifically for code development, splicing parts of .js in and out during debugging and refactoring parts of it. I used to be a junior web dev when I was younger and do understand it/can maintain and edit it myself/made most notes so you can read it. All other elements are also made by yours truly, a 32 year old nerd named Ray.
 
 I hate AI too generally: It's like what the Digital Audio Workstation (Which was experimental in the 70's, 80's, requiring expensive computers and specialty equipment until the 90's where it slowly became the standard into the 2000's.) did to music which was an evolution/easier replacement of the MPC (1988 w/ the Akai MPC60) an earlier accessible tool to produce music that still required an expensive purchase and DAT/Tape machines/samplers (90's, like the Boss SP-303) of old that replaced reel-to-reel recording that  costed hundreds, thousands of dollars in tape to record. 
