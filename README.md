@@ -83,11 +83,9 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 - [Healing Mines](https://2e.aonsrd.com/feats/2812-healing-mines) (Rolloption that overrides the Detonate Mine action description w/ it's own healing button/calculation, cannot automate otherwise/change damage type to healing.) [Also supports Impressive Healing Mines, again, overriding the overide.)
 - [Energy Neutralizer](https://2e.aonsrd.com/feats/2817-energy-neutralizer) -> Enhanced Energy Neutralizer (Works correctly and respects the tree.)
 - [Transmutative Casing](https://2e.aonsrd.com/feats/2820-transmutative-casing) -> Advanced Transmutative Casing -> Superior Transmutative Casing (Adds precious material flag to weapon, respects the tree.) [NOTE that Rules-wise Transmuative Coating only allows ONE material, just like RAW you can only craft an item out of one precious material.]
-- [Debilitating Exocortex](https://2e.aonsrd.com/feats/2822-debilitating-exocortex) -> Improved Debilitating Exocortex -> Double Debilitating Exocortex (Work correctly, condenses as expected.)
+- [Debilitating Exocortex](https://2e.aonsrd.com/feats/2822-debilitating-exocortex) -> Improved Debilitating Exocortex -> Double Debilitating Exocortex (Work correctly, condenses as expected.) + Foolproof Debilitations feature.
 - [Glitch Pulse](https://2e.aonsrd.com/feats/2847-glitch-pulse) (Reminder added to damage rolls.)
 - [Exploitive Assault](https://2e.aonsrd.com/feats/2855-exploitive-assault) (Reminder in damage rolls as you cannot predicate a reduction of resistance like that easily.)
-
-[Foolproof Debilitations](https://2e.aonsrd.com/feats/2856-foolproof-debilitations)** (Reminders)
 
 ### Passive Automations/Reminders (Middle of Macro)
 - [Boosting The Basics](https://2e.aonsrd.com/feats/2821-boosting-the-basics) (Full Automation/Value Changes if you have it.)
