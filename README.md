@@ -28,9 +28,6 @@ This is a small module that allows a dense Javascript Macro to do the heavy lift
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/84b6d67a-316c-425a-9a0e-ef2192890ca4" />
 
 - Text reminder of what passive feats you have are doing including all class features from levels 1 - 20.
-
-<img width="338" height="74" alt="image" src="https://github.com/user-attachments/assets/3eeae7ff-a1af-4fe4-8567-3ceacb48dea0" />
-
 - It has a toggle for durations of effects based on what feats you have (Enduring Mods, Extra Enduring Mods, Steady Modifications auto-defaults to 1m, etc.)
 
 
